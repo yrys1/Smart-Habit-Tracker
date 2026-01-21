@@ -1,3 +1,5 @@
+Live Server : https://smart-habit-tracker-swart.vercel.app/
+
 # Smart Habit Tracker
 
 Smart Habit Tracker ist eine einfache Web-Anwendung zur Verfolgung täglicher Gewohnheiten.
